@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Map em JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Exercícios com Map</h1>
+
+  <section>
+    <h2>1️⃣ Criar e Adicionar Livros ao Map</h2>
+    <input type="text" id="titulo1" placeholder="Título 1">
+    <input type="text" id="autor1" placeholder="Autor 1">
+    <br>
+    <input type="text" id="titulo2" placeholder="Título 2">
+    <input type="text" id="autor2" placeholder="Autor 2">
+    <br>
+    <input type="text" id="titulo3" placeholder="Título 3">
+    <input type="text" id="autor3" placeholder="Autor 3">
+    <br>
+    <button onclick="adicionarLivros()">Adicionar Livros</button>
+  </section>
+
+  <section>
+    <h2>2️⃣ Acessar Autor pelo Título</h2>
+    <input type="text" id="buscaTitulo" placeholder="Título para buscar">
+    <br>
+    <button onclick="acessarAutor()">Buscar Autor</button>
+  </section>
+
+  <section>
+    <h2>3️⃣ Iterar sobre todos os Livros</h2>
+    <button onclick="iterarLivros()">Listar Livros</button>
+  </section>
+
+  <section>
+    <h2>4️⃣ Métodos: size, delete, has</h2>
+    <input type="text" id="removerTitulo" placeholder="Título para remover">
+    <input type="text" id="verificarTitulo" placeholder="Título para verificar">
+    <br>
+    <button onclick="manipularMap()">Executar Ações</button>
+  </section>
+
+  <section>
+    <h2>5️⃣ Map com Tipos de Chaves Diferentes</h2>
+    <button onclick="mapComTipos()">Criar e Mostrar Map</button>
+  </section>
+
+  <div id="saida"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
